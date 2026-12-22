@@ -108,6 +108,6 @@ TaskMaster 2.0 builds upon TaskMaster 1.0, focusing on improved organisation, ma
 
 ---
 
-**Author:** Kushank Kumar
+**Author:** Kushank Kumar    
 **Project:** TaskMaster 2.0  
 **GitHub:** https://github.com/Black22693
